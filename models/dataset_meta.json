@@ -1,0 +1,179 @@
+{
+  "feature_names": [
+    "checking_status",
+    "duration",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker"
+  ],
+  "sample_row": {
+    "checking_status": "<0",
+    "duration": "6.0",
+    "credit_history": "critical/other existing credit",
+    "purpose": "radio/tv",
+    "credit_amount": "1169.0",
+    "savings_status": "no known savings",
+    "employment": ">=7",
+    "installment_commitment": "4.0",
+    "personal_status": "male single",
+    "other_parties": "none",
+    "residence_since": "4.0",
+    "property_magnitude": "real estate",
+    "age": "67.0",
+    "other_payment_plans": "none",
+    "housing": "own",
+    "existing_credits": "2.0",
+    "job": "skilled",
+    "num_dependents": "1.0",
+    "own_telephone": "yes",
+    "foreign_worker": "yes"
+  },
+  "value_options": {
+    "personal_status": [
+      "female div/dep/mar",
+      "male div/sep",
+      "male mar/wid",
+      "male single"
+    ],
+    "savings_status": [
+      "100<=X<500",
+      "500<=X<1000",
+      "<100",
+      ">=1000",
+      "no known savings"
+    ],
+    "purpose": [
+      "business",
+      "domestic appliance",
+      "education",
+      "furniture/equipment",
+      "new car",
+      "other",
+      "radio/tv",
+      "repairs",
+      "retraining",
+      "used car"
+    ],
+    "other_payment_plans": [
+      "bank",
+      "none",
+      "stores"
+    ],
+    "employment": [
+      "1<=X<4",
+      "4<=X<7",
+      "<1",
+      ">=7",
+      "unemployed"
+    ],
+    "own_telephone": [
+      "none",
+      "yes"
+    ],
+    "housing": [
+      "for free",
+      "own",
+      "rent"
+    ],
+    "other_parties": [
+      "co applicant",
+      "guarantor",
+      "none"
+    ],
+    "job": [
+      "high qualif/self emp/mgmt",
+      "skilled",
+      "unemp/unskilled non res",
+      "unskilled resident"
+    ],
+    "foreign_worker": [
+      "no",
+      "yes"
+    ],
+    "credit_history": [
+      "all paid",
+      "critical/other existing credit",
+      "delayed previously",
+      "existing paid",
+      "no credits/all paid"
+    ],
+    "property_magnitude": [
+      "car",
+      "life insurance",
+      "no known property",
+      "real estate"
+    ],
+    "checking_status": [
+      "0<=X<200",
+      "<0",
+      ">=200",
+      "no checking"
+    ]
+  },
+  "integer_fields": [
+    "age",
+    "duration",
+    "existing_credits",
+    "installment_commitment",
+    "num_dependents",
+    "residence_since"
+  ],
+  "categorical_fields": [
+    "checking_status",
+    "credit_history",
+    "employment",
+    "foreign_worker",
+    "housing",
+    "job",
+    "other_parties",
+    "other_payment_plans",
+    "own_telephone",
+    "personal_status",
+    "property_magnitude",
+    "purpose",
+    "savings_status"
+  ],
+  "form_groups": {
+    "Situacao financeira e credito": [
+      "checking_status",
+      "credit_amount",
+      "duration",
+      "purpose",
+      "savings_status",
+      "installment_commitment"
+    ],
+    "Perfil pessoal e profissional": [
+      "age",
+      "personal_status",
+      "employment",
+      "residence_since",
+      "housing",
+      "job",
+      "num_dependents",
+      "own_telephone",
+      "foreign_worker"
+    ],
+    "Historico e garantias": [
+      "credit_history",
+      "other_parties",
+      "property_magnitude",
+      "other_payment_plans",
+      "existing_credits"
+    ]
+  }
+}

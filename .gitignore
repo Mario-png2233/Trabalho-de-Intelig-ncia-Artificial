@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+models/*.pkl
+outputs/*
+!outputs/.gitkeep
+!models/.gitkeep
+.ipynb_checkpoints/
+.DS_Store
